@@ -4,6 +4,7 @@ window.STUDIO={
  site:"Behavior Lessons",
  title:"Story and Game Maker",
  home:"../",
+ data:"../baseline/", /* the Baseline Data page */
  pics:"../../staff-training/",      /* where slide pictures live */
  api:"https://script.google.com/macros/s/AKfycbwV3zygeFlEQ8-wmbO-m1EWiYX3uxbj5nOVFd6Sperlqf635dt68m2AvJhkKLx1ERMK/exec",
  ls:"stt-pe",        /* the Editor PIN is shared with Staff Training on this device */
